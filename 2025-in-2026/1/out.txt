@@ -1,0 +1,32 @@
+dial is at 50 and ans is 0
+after moving 32, dial is at 82 and ans is 0
+
+dial is at 82 and ans is 0
+after moving 70, dial is at 52 and ans is 1
+
+dial is at 52 and ans is 1
+after moving 48, dial is at 0 and ans is 2
+
+dial is at 0 and ans is 2
+after moving 95, dial is at 95 and ans is 2
+
+dial is at 95 and ans is 2
+after moving 60, dial is at 55 and ans is 3
+
+dial is at 55 and ans is 3
+after moving 45, dial is at 0 and ans is 4
+
+dial is at 0 and ans is 4
+after moving 99, dial is at 99 and ans is 4
+
+dial is at 99 and ans is 4
+after moving 1, dial is at 0 and ans is 5
+
+dial is at 0 and ans is 5
+after moving 14, dial is at 14 and ans is 5
+
+dial is at 14 and ans is 5
+after moving 18, dial is at 32 and ans is 5
+
+32
+5
