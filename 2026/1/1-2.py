@@ -1,5 +1,8 @@
+from typing import Counter
+
 with open("in.txt") as f:
-    numLines = 10
-    # numLines = 4493
+    numLines = 2002
+    a = []
     for _ in range(numLines):
-        line = f.readline().strip()
+        a.append(int(f.readline().strip()))
+    print(Counter(a).most_common()[-1][0]*Counter(a).most_common()[-2][0]*Counter(a).most_common()[-3][0])
